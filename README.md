@@ -5,7 +5,7 @@
 Full stack developer in Athens, building software since 2024.<br>
 Mostly security tooling and UI/UIX, plus client work.
 
-[Website](https://kostis.wtf) · [CV](https://kostis.wtf/cv) · [Book a call](https://kostis.wtf/book) · [Discord](https://discord.com/users/981607036192190534)
+[Website](https://kostis.wtf) · [CV](https://kostis.wtf/cv) · [Discord](https://discord.com/users/981607036192190534)
 
 ## Stack
 
