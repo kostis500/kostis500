@@ -33,8 +33,7 @@ Mostly security tooling and UI/UX, plus client work.
 [Version Control](https://www.coursera.org/account/accomplishments/verify/MCQAAGHBEGXZ) · Meta<br>
 [Foundations of User Experience (UX) Design](https://coursera.org/verify/NFSFIKQQT9N3) · Google<br>
 [Create High-Fidelity Designs and Prototypes in Figma](https://coursera.org/verify/1QL7LIDCHMHA) · Google<br>
-Advanced Level Certificate in English (ALCE) · Hellenic American University<br>
-Michigan English Proficiency
+
 
 </details>
 
